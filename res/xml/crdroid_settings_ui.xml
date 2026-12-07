@@ -19,6 +19,13 @@
     xmlns:lineage="http://schemas.android.com/apk/res-auto"
     xmlns:settings="http://schemas.android.com/apk/res/com.android.settings">
 
+    <com.crdroid.settings.preferences.SystemSettingSwitchPreference
+        android:key="pureframe_liquid_glass"
+        android:title="@string/liquid_glass_title"
+        android:summary="@string/liquid_glass_summary"
+        android:defaultValue="true" />
+
+
     <!-- Ambient Display -->
     <Preference
         android:key="doze_fragment"

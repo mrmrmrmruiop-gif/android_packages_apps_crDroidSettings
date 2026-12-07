@@ -127,6 +127,10 @@
     <!-- OTA -->
     <string name="crdroid_update_title">PureFrame Updates</string>
     <string name="crdroid_update_summary">Check and download latest PureFrame update</string>
+    <!-- PureFrame Liquid Glass -->
+     
+    <string name="liquid_glass_title">Liquid Glass UI</string>
+    <string name="liquid_glass_summary">Enable translucent frosted glass panels on Quick Settings and notifications (capable GPUs)</string>
 
     <!-- Units -->
     <string name="unit_seconds">seconds</string>
@@ -144,3 +148,7 @@
 
     <!-- Notification log -->
     <string name="notification_log_summary">Show notifications history log</string>
+
+         <!-- Default getTimeSpentInApp string for Wellbeing to display. [CHAR LIMIT=NONE] -->
+    <string name="duration_less_than_one_minute">Less than 1 minute</string>
+</resources>

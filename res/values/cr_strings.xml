@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-     Copyright (C) 2016-2026 crDroid Android Project
+     Copyright (C) 2016-2026  Android Project
 
      Licensed under the Apache License, Version 2.0 (the "License");
      you may not use this file except in compliance with the License.
@@ -17,10 +17,10 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
 
     <!-- App Title -->
-    <string name="crdroid_settings_title">crDroid Settings</string>
-    <string name="crdroid_settings_summary">Open goodness</string>
+    <string name="PureFrame_settings_title">PureFrame Settings</string>
+    <string name="PureFrame_settings_summary">Open goodness</string>
     <string name="reset_settings_title">Reset settings</string>
-    <string name="reset_settings_message">This will reset most crdroid settings to their default values for the current user. Would you like to continue?</string>
+    <string name="reset_settings_message">This will reset most PureFrame settings to their default values for the current user. Would you like to continue?</string>
 
     <!-- Personalization Categories -->
     <string name="button_title">Buttons</string>
@@ -77,56 +77,56 @@
     <string name="system_badge">SYS</string>
 
     <!-- Changelog -->
-    <string name="changelog_crdroid_title">Current changelog</string>
-    <string name="changelog_crdroid_summary">View changes in the ROM installed</string>
-    <string name="changelog_crdroid_error">Unable to load changelog</string>
+    <string name="changelog_PureFrame_title">Current changelog</string>
+    <string name="changelog_PureFrame_summary">View changes in the ROM installed</string>
+    <string name="changelog_PureFrame_error">Unable to load changelog</string>
 
-    <!-- About crDroid -->
-    <string name="about_crdroid">About crDroid</string>
+    <!-- About PureFrame -->
+    <string name="about_PureFrame">About PureFrame</string>
     <string name="about_device_name">Device</string>
 
-    <!-- Share crDroid -->
-    <string name="share_crdroid_title">Share crDroid</string>
-    <string name="share_crdroid_summary">Let others know about crDroid</string>
-    <string name="share_message">Check out if #crDroidAndroid is available for your device @ https://crdroid.net/</string>
-    <string name="share_chooser_title">Share crDroid</string>
+    <!-- Share PureFrame -->
+    <string name="share_PureFrame_title">Share PureFrame</string>
+    <string name="share_PureFrame_summary">Let others know about PureFrame</string>
+    <string name="share_message">Check out if #PureFrameAndroid is available for your device @ https://PureFrame.net/</string>
+    <string name="share_chooser_title">Share PureFrame</string>
 
-    <!-- Sites crDroid -->
-    <string name="crdroid_source_title">GitHub</string>
-    <string name="crdroid_source_summary">We love open source, check us out</string>
-    <string name="crdroid_telegram_title">crDroid community</string>
-    <string name="crdroid_telegram_summary">We are on telegram. Join us!</string>
-    <string name="crdroid_telegram_channel_title">Updates channel</string>
-    <string name="crdroid_telegram_channel_summary">Get notified of new builds on Telegram</string>
-    <string name="crdroid_website_title">Official website</string>
-    <string name="crdroid_website_summary">Visit our official website</string>
-    <string name="crdroid_translate_title">Translations</string>
-    <string name="crdroid_translate_summary">Help with localisation of ROM in your language!</string>
-    <string name="crdroid_sponsor_title" translatable="false">ScopeHosts</string>
-    <string name="crdroid_sponsor_summary">Visit our website host partner</string>
-    <string name="crdroid_buildserversponsor_title" translatable="false">InterServer</string>
-    <string name="crdroid_buildserversponsor_summary">We recommend their servers if interested in one</string>
+    <!-- Sites  -->
+    <string name="PureFrame_source_title">GitHub</string>
+    <string name="PureFrame_source_summary">We love open source, check us out</string>
+    <string name="PureFrame_telegram_title">PureFrame community</string>
+    <string name="PureFrame_telegram_summary">We are on telegram. Join us!</string>
+    <string name="PureFrame_telegram_channel_title">Updates channel</string>
+    <string name="PureFrame_telegram_channel_summary">Get notified of new builds on Telegram</string>
+    <string name="PureFrame_website_title">Official website</string>
+    <string name="PureFrame_website_summary">Visit our official website</string>
+    <string name="PureFrame_translate_title">Translations</string>
+    <string name="PureFrame_translate_summary">Help with localisation of ROM in your language!</string>
+    <string name="PureFrame_sponsor_title" translatable="false">ScopeHosts</string>
+    <string name="PureFrame_sponsor_summary">Visit our website host partner</string>
+    <string name="PureFrame_buildserversponsor_title" translatable="false">InterServer</string>
+    <string name="PureFrame_buildserversponsor_summary">We recommend their servers if interested in one</string>
 
-    <!-- Support crDroid -->
-    <string name="crdroid_donate_preference_title">Support us</string>
-    <string name="crdroid_donate_preference_summary">Donate to support further development</string>
-    <string name="crdroid_donate_title">crDroid needs your help!</string>
-    <string name="crdroid_donate_notification_text">Tap to learn more or dismiss this message</string>
-    <string name="crdroid_donate_message">crDroid Android is an open-source project which needs your help to keep website online, our build servers running and to deliver high-quality builds for your device.\n\n
+    <!-- Support  -->
+    <string name="PureFrame_donate_preference_title">Support us</string>
+    <string name="PureFrame_donate_preference_summary">Donate to support further development</string>
+    <string name="PureFrame_donate_title">PureFrame needs your help!</string>
+    <string name="PureFrame_donate_notification_text">Tap to learn more or dismiss this message</string>
+    <string name="_donate_message"> Android is an open-source project which needs your help to keep website online, our build servers running and to deliver high-quality builds for your device.\n\n
 A small donation helps keep this project alive and improving. You can dismiss this message for a month by clicking below button, but do consider to help if you can. Your support means a lot to us!</string>
-    <string name="crdroid_donate_button">Donate now</string>
-    <string name="crdroid_later_button">Maybe next month</string>
-    <string name="crdroid_channel_name">crDroid notifications</string>
-    <string name="crdroid_channel_desc">Project specific notifications</string>
-    <string name="crdroid_donate_still_needed">We still need €%,d this month. Help us reach our goal.</string>
-    <string name="crdroid_donate_thank_you">We appreciate all donations for this month. You can still contribute and make a difference!</string>
-    <string name="crdroid_donate_raised">€%,d raised</string>
-    <string name="crdroid_donate_total">of €%,d goal</string>
-    <string name="crdroid_donate_loading">Updating progress...</string>
+    <string name="_donate_button">Donate now</string>
+    <string name="_later_button">Maybe next month</string>
+    <string name="_channel_name"> notifications</string>
+    <string name="_channel_desc">Project specific notifications</string>
+    <string name="_donate_still_needed">We still need €%,d this month. Help us reach our goal.</string>
+    <string name="_donate_thank_you">We appreciate all donations for this month. You can still contribute and make a difference!</string>
+    <string name="_donate_raised">€%,d raised</string>
+    <string name="_donate_total">of €%,d goal</string>
+    <string name="_donate_loading">Updating progress...</string>
 
     <!-- OTA -->
-    <string name="crdroid_update_title">Updates</string>
-    <string name="crdroid_update_summary">Check and download latest update</string>
+    <string name="_update_title">Updates</string>
+    <string name="_update_summary">Check and download latest update</string>
 
     <!-- Units -->
     <string name="unit_seconds">seconds</string>
@@ -571,7 +571,7 @@ A small donation helps keep this project alive and improving. You can dismiss th
         <item quantity="one">Replaced %1$d emoji font in app data. Apps that use downloadable emoji now fall back to the system emoji.</item>
         <item quantity="other">Replaced %1$d emoji fonts in app data. Apps that use downloadable emoji now fall back to the system emoji.</item>
     </plurals>
-    <string name="emoji_picker_footer">Emoji styles are downloaded from crDroid\'s theme repository and kept on the device, so you can switch between them without downloading again. You can also add your own .ttf emoji font of up to 128 MB, for example from an emoji Magisk module (system/fonts/NotoColorEmoji.ttf). Any emoji a font lacks still come from the system emoji.</string>
+    <string name="emoji_picker_footer">Emoji styles are downloaded from \'s theme repository and kept on the device, so you can switch between them without downloading again. You can also add your own .ttf emoji font of up to 128 MB, for example from an emoji Magisk module (system/fonts/NotoColorEmoji.ttf). Any emoji a font lacks still come from the system emoji.</string>
     <string name="emoji_error_title">Couldn\'t change the emoji</string>
     <string name="emoji_error_invalid_file">This file isn\'t an emoji font the system can use. Choose a .ttf font of up to 128 MB that contains color emoji.</string>
     <string name="emoji_error_not_installed">Install a custom emoji font first.</string>
@@ -771,8 +771,8 @@ A small donation helps keep this project alive and improving. You can dismiss th
     <string name="qs_footer_services_icon_title">Running services shortcut</string>
     <string name="qs_footer_settings_icon_title">Settings shortcut</string>
 
-    <!-- Device Info screen. crDroid legal. -->
-    <string name="crdroid_license_title">crDroid legal</string>
+    <!-- Device Info screen.  legal. -->
+    <string name="_license_title"> legal</string>
 
     <!-- Quick Settings brightness slider -->
     <string name="qs_brightness_slider_category">Brightness slider</string>
@@ -1247,7 +1247,7 @@ A small donation helps keep this project alive and improving. You can dismiss th
     <string name="status_bar_logo_position_title">Logo position</string>
     <string name="status_bar_logo_style_title">Logo style</string>
     <string name="status_bar_logo_style_summary">Select custom logo to be displayed</string>
-    <string name="status_bar_logo_style_crdroid">crDroid</string>
+    <string name="status_bar_logo_style_"></string>
     <string name="status_bar_logo_style_android">Android</string>
     <string name="status_bar_logo_style_adidas">Adidas</string>
     <string name="status_bar_logo_style_alien">Alien</string>
@@ -2066,7 +2066,7 @@ A small donation helps keep this project alive and improving. You can dismiss th
     <string name="build_maintainer_title">Device maintainer</string>
     <string name="build_maintainer_unofficial">Unofficial</string>
     <string name="build_maintainer_summary" translatable="false"></string>
-    <string name="build_maintainer_donate_url" translatable="false">https://crdroid.net/donate</string>
+    <string name="build_maintainer_donate_url" translatable="false">https://.net/donate</string>
 
     <!-- Settings UI -->
     <string name="settings_icon_title">Settings style</string>
